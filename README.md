@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Fullstack em formação`**
 
-Me chamo Cauã Franco, tenho 19 anos e sou graduando em Sistemas de Informação na UFS. Tenho interesse pela área de desenvolvimento de software e estou construindo minha base técnica com foco em Java/Spring Boot para construção de APIs robustas e Angular para interfaces modernas. Busco evoluir constantemente através de projetos práticos, sempre com o objetivo de me tornar um desenvolvedor fullstack.
+Me chamo Cauã Franco, tenho 20 anos e sou graduando em Sistemas de Informação na UFS. Tenho interesse pela área de desenvolvimento de software e estou construindo minha base técnica com foco em Java/Spring Boot para construção de APIs robustas e Angular para interfaces modernas. Busco evoluir constantemente através de projetos práticos, sempre com o objetivo de me tornar um desenvolvedor fullstack.
 
 ---
 
